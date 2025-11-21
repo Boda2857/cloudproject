@@ -1,0 +1,26 @@
+:root {
+    --bodyfont: #000000;
+}
+.flex {
+    display: flex;
+    align-items: center;
+}
+* {
+    margin: 0;
+    padding: 0;
+}
+html {
+      font-family: system-ui, -apple-system , Roboto, sans-serif;
+}
+
+a, button{
+    all : unset ;
+    display : inline-block;
+    transition: 0.2s;
+}
+button :active , a:active{
+    scale :0.9;
+}
+button :hover , a:hover{
+cursor: pointer;
+}
